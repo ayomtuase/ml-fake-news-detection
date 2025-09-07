@@ -43,7 +43,6 @@ The model's performance is evaluated using the following metrics:
 - Precision
 - Recall
 - F1-score
-- Confusion Matrix
 
 ## Features
 
