@@ -61,6 +61,8 @@ The project implements and compares the performance of the following machine lea
 
 - Logistic Regression
 - Decision Tree Classifier
+- Random Forest
+- Gradient Boosting Classifier
 
 The text data is preprocessed and vectorized before being fed into these models for classification.
 
